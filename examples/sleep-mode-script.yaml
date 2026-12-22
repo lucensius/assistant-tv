@@ -1,0 +1,12 @@
+# Opens Assistant TV in sleep mode, even if the app is closed.
+# Settings > Automations & scenes > Scripts > Create script > Edit in YAML
+alias: Sleep mode
+icon: mdi:weather-night
+mode: single
+sequence:
+  - action: media_player.play_media
+    target:
+      entity_id: media_player.your_apple_tv
+    data:
+      media_content_type: url
+      media_content_id: hometv://sleep

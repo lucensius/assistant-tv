@@ -1,0 +1,14 @@
+# Turns a button or contact into a doorbell that Assistant TV recognizes.
+# Add this to configuration.yaml, then reload template entities.
+template:
+  - triggers:
+      - trigger: state
+        entity_id: binary_sensor.your_doorbell_button
+        from: "off"
+        to: "on"
+    event:
+      - name: Front door
+        unique_id: assistant_tv_front_door
+        device_class: doorbell
+        event_types: "{{ ['ring'] }}"
+        event_type: ring
