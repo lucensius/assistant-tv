@@ -1,6 +1,6 @@
-# Opens Assistant TV in sleep mode, even if the app is closed.
+# Opens Assistant TV in Always-On Mode, even if the app is closed.
 # Settings > Automations & scenes > Scripts > Create script > Edit in YAML
-alias: Sleep mode
+alias: Always-On Mode
 icon: mdi:weather-night
 mode: single
 sequence:

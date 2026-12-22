@@ -36,31 +36,31 @@ The label's ID must match exactly. Home Assistant creates it from the name, so s
 
 Replace `media_player.your_apple_tv` and similar placeholders with your own entities.
 
-### Start sleep mode from iPhone or iPad
+### Start Always-On Mode from iPhone or iPad
 
-![Sleep mode of the demo](images/sleep.jpg)
+![Always-On Mode of the demo](images/sleep.jpg)
 
 You need the [Apple TV integration](https://www.home-assistant.io/integrations/apple_tv/) in Home Assistant.
 
 1. Create the script from [examples/sleep-mode-script.yaml](examples/sleep-mode-script.yaml).
-2. In the Shortcuts app, add a Home Assistant action that runs a script and choose **Sleep mode**.
+2. In the Shortcuts app, add a Home Assistant action that runs a script and choose **Always-On Mode**.
 
 The script opens Assistant TV even if it is closed. It interrupts whatever is playing.
 
-### Start sleep mode in the evening
+### Start Always-On Mode in the evening
 
-[examples/sleep-mode-automation.yaml](examples/sleep-mode-automation.yaml) starts sleep mode at 10 pm, but only if the Apple TV is on and nothing is playing.
+[examples/sleep-mode-automation.yaml](examples/sleep-mode-automation.yaml) starts Always-On Mode at 10 pm, but only if the Apple TV is on and nothing is playing.
 
 ### Camera when the doorbell rings
 
-During sleep mode, the camera can appear when someone rings.
+During Always-On Mode, the camera can appear when someone rings.
 
-1. In the app, open **Settings > Sleep mode > Doorbell and motion**.
+1. In the app, open **Settings > Always-On Mode > Doorbell and motion**.
 2. Choose a camera for your doorbell, then **Test the pop-up**.
 
 The app finds doorbells by the device class `doorbell` of an event entity. If yours is just a button or a contact, turn it into a doorbell with [examples/doorbell.yaml](examples/doorbell.yaml).
 
-Pop-ups appear only while sleep mode is running, not on top of other apps.
+Pop-ups appear only while Always-On Mode is running, not on top of other apps.
 
 ### Waste collection
 

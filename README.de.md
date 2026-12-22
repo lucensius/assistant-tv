@@ -36,31 +36,31 @@ Die ID des Labels muss genau stimmen. Home Assistant bildet sie aus dem Namen, n
 
 Ersetze Platzhalter wie `media_player.your_apple_tv` durch deine eigenen Entitäten.
 
-### Ruhemodus vom iPhone oder iPad starten
+### Always-On-Mode vom iPhone oder iPad starten
 
-![Ruhemodus der Demo](images/sleep.jpg)
+![Always-On-Mode der Demo](images/sleep.jpg)
 
 Du brauchst die [Apple-TV-Integration](https://www.home-assistant.io/integrations/apple_tv/) in Home Assistant.
 
 1. Lege das Skript aus [examples/sleep-mode-script.yaml](examples/sleep-mode-script.yaml) an.
-2. Füge in der App Kurzbefehle eine Home-Assistant-Aktion hinzu, die ein Skript ausführt, und wähle **Sleep mode**.
+2. Füge in der App Kurzbefehle eine Home-Assistant-Aktion hinzu, die ein Skript ausführt, und wähle **Always-On Mode**.
 
 Das Skript öffnet Assistant TV auch dann, wenn die App geschlossen ist. Es unterbricht, was gerade läuft.
 
-### Ruhemodus am Abend starten
+### Always-On-Mode am Abend starten
 
-[examples/sleep-mode-automation.yaml](examples/sleep-mode-automation.yaml) startet den Ruhemodus um 22 Uhr, aber nur, wenn der Apple TV an ist und nichts abspielt.
+[examples/sleep-mode-automation.yaml](examples/sleep-mode-automation.yaml) startet den Always-On-Mode um 22 Uhr, aber nur, wenn der Apple TV an ist und nichts abspielt.
 
 ### Kamerabild, wenn es klingelt
 
-Im Ruhemodus kann die Kamera erscheinen, wenn es klingelt.
+Im Always-On-Mode kann die Kamera erscheinen, wenn es klingelt.
 
-1. Öffne in der App **Einstellungen > Ruhemodus > Klingel und Bewegung**.
+1. Öffne in der App **Einstellungen > Always-On-Mode > Klingel und Bewegung**.
 2. Wähle eine Kamera für deine Klingel und danach **Einblendung testen**.
 
 Die App erkennt Klingeln an der Geräteklasse `doorbell` einer Ereignis-Entität. Ist deine Klingel nur ein Taster oder Kontakt, machst du sie mit [examples/doorbell.yaml](examples/doorbell.yaml) zur Klingel.
 
-Einblendungen erscheinen nur, während der Ruhemodus läuft, nicht über anderen Apps.
+Einblendungen erscheinen nur, während der Always-On-Mode läuft, nicht über anderen Apps.
 
 ### Müllabfuhr
 

@@ -1,6 +1,6 @@
-# Starts sleep mode at 10 pm if the Apple TV is on and nothing is playing.
+# Starts Always-On Mode at 10 pm if the Apple TV is on and nothing is playing.
 # Settings > Automations & scenes > Create automation > Edit in YAML
-alias: Sleep mode in the evening
+alias: Always-On Mode in the evening
 mode: single
 triggers:
   - trigger: time
