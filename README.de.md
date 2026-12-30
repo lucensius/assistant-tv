@@ -6,7 +6,7 @@
 
 ### [Beta über TestFlight laden](https://testflight.apple.com/join/jkFEnT6N)
 
-![Home-Assistant-Dashboard auf dem Apple TV mit Räumen, Licht und Klima](images/home.jpg)
+![Always-On-Mode auf dem Apple TV: Querschnitt des Hauses, Räume leuchten, wenn dort Licht brennt](images/de/house.jpg)
 
 ## Funktionen
 
@@ -17,6 +17,19 @@
 - **Anmeldung per QR-Code:** kein Token abtippen
 - **Privat:** direkte Verbindung zu deinem eigenen Home Assistant, ohne Server dazwischen
 - **Sprachen:** Deutsch, Englisch und Spanisch
+
+## Screenshots
+
+Bilder aus der eingebauten Demo.
+
+<p>
+<a href="images/de/home.jpg"><img src="images/de/home.jpg" width="49%" alt="Home-Assistant-Dashboard auf dem Apple TV mit Favoriten und Szenen"></a>
+<a href="images/de/cameras.jpg"><img src="images/de/cameras.jpg" width="49%" alt="Home-Assistant-Kameras auf dem Apple TV mit Live-Bild und Aufnahmen"></a>
+<a href="images/de/climate.jpg"><img src="images/de/climate.jpg" width="49%" alt="Klima und Thermostate aller Räume auf dem Apple TV"></a>
+<a href="images/de/departure-board.jpg"><img src="images/de/departure-board.jpg" width="49%" alt="Abfahrtstafel mit Terminen, To-dos und Müllabfuhr"></a>
+<a href="images/de/day-ring.jpg"><img src="images/de/day-ring.jpg" width="49%" alt="Der Tag als Ring mit Tageslicht und Terminen"></a>
+<a href="images/de/custom-view.jpg"><img src="images/de/custom-view.jpg" width="49%" alt="Eigene Ansicht mit Uhr, Wetter, Kalender, Sensoren und Musik"></a>
+</p>
 
 ## Beta installieren
 

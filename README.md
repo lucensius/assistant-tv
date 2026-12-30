@@ -6,7 +6,7 @@
 
 ### [Join the beta on TestFlight](https://testflight.apple.com/join/jkFEnT6N)
 
-![Home Assistant dashboard on Apple TV with rooms, lights and climate](images/home.jpg)
+![Always-On Mode on Apple TV: cutaway of the house, rooms glow when their Home Assistant lights are on](images/en/house.jpg)
 
 ## Features
 
@@ -17,6 +17,19 @@
 - **QR code login:** no access token to type
 - **Private:** connects directly to your own Home Assistant, without a server in between
 - **Languages:** English, German and Spanish
+
+## Screenshots
+
+Pictures from the built-in demo.
+
+<p>
+<a href="images/en/home.jpg"><img src="images/en/home.jpg" width="49%" alt="Home Assistant dashboard on Apple TV with favorites and scenes"></a>
+<a href="images/en/cameras.jpg"><img src="images/en/cameras.jpg" width="49%" alt="Home Assistant cameras on Apple TV with live view and recordings"></a>
+<a href="images/en/climate.jpg"><img src="images/en/climate.jpg" width="49%" alt="Climate and thermostats of every room on Apple TV"></a>
+<a href="images/en/departure-board.jpg"><img src="images/en/departure-board.jpg" width="49%" alt="Departure board with events, to-dos and waste collection"></a>
+<a href="images/en/day-ring.jpg"><img src="images/en/day-ring.jpg" width="49%" alt="The day as a ring with daylight and calendar events"></a>
+<a href="images/en/custom-view.jpg"><img src="images/en/custom-view.jpg" width="49%" alt="Custom view with clock, weather, calendar, sensors and music"></a>
+</p>
 
 ## Install the beta
 
