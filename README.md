@@ -1,12 +1,32 @@
 <img src="images/icon.png" width="160" alt="Assistant TV icon">
 
-# Assistant TV
+# Assistant TV: Home Assistant app for Apple TV
 
-**Your Home Assistant on Apple TV.** This is the support page with help and small examples. [Deutsche Version](README.de.md)
+**A native tvOS app that brings your Home Assistant dashboard to Apple TV, made for the Siri Remote.** This is the support page with help and small examples. [Deutsche Version](README.de.md)
 
-![Home page of the demo](images/home.jpg)
+### [Join the beta on TestFlight](https://testflight.apple.com/join/jkFEnT6N)
 
-> The app is not available in the App Store yet. The source code is not part of this repository.
+![Home Assistant dashboard on Apple TV with rooms, lights and climate](images/home.jpg)
+
+## Features
+
+- **Automatic dashboard:** built from your Home Assistant floors, areas and devices
+- **Smart home control:** lights, climate, covers, scenes, security, media players and to-do lists
+- **Cameras:** live view on the TV and recent clips on the Apple TV Home Screen
+- **Always-On Mode:** clock, weather and the state of your home while the TV is idle, with a camera pop-up when the doorbell rings
+- **QR code login:** no access token to type
+- **Private:** connects directly to your own Home Assistant, without a server in between
+- **Languages:** English, German and Spanish
+
+## Install the beta
+
+You need an Apple TV with tvOS 18 or later.
+
+1. Open the [TestFlight link](https://testflight.apple.com/join/jkFEnT6N) on your iPhone or iPad and accept the invitation.
+2. Install **TestFlight** from the App Store on your Apple TV. Use the same Apple Account.
+3. Open TestFlight on the Apple TV and install **Assistant TV**.
+
+> The source code of the app is not part of this repository.
 
 ## Getting started
 
@@ -38,7 +58,7 @@ Replace `media_player.your_apple_tv` and similar placeholders with your own enti
 
 ### Start Always-On Mode from iPhone or iPad
 
-![Always-On Mode of the demo](images/sleep.jpg)
+![Always-On Mode with Home Assistant data on Apple TV](images/sleep.jpg)
 
 You need the [Apple TV integration](https://www.home-assistant.io/integrations/apple_tv/) in Home Assistant.
 
@@ -84,7 +104,7 @@ Install [Waste Collection Schedule](https://github.com/mampfes/hacs_waste_collec
 
 ## Ask a question or report a problem
 
-Open an [issue](https://github.com/lucensius/assistant-tv/issues). Issues are public, so please **never post tokens, passwords, your Home Assistant address or camera images**.
+Open an [issue](https://github.com/lucensius/assistant-tv/issues) or send feedback through TestFlight. Issues are public, so please **never post tokens, passwords, your Home Assistant address or camera images**.
 
 ## Privacy
 
